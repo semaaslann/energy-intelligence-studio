@@ -1,2 +1,4 @@
-black>=24.0.0
-pytest>=8.0.0
+black
+pytest
+ruff
+python-dotenv

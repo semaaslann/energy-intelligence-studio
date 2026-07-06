@@ -1,6 +1,5 @@
 from pathlib import Path
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -19,7 +18,9 @@ def test_required_project_files_exist():
     ]
 
     missing_files = [
-        file_path for file_path in required_files if not (PROJECT_ROOT / file_path).is_file()
+        file_path
+        for file_path in required_files
+        if not (PROJECT_ROOT / file_path).is_file()
     ]
 
     assert missing_files == []
